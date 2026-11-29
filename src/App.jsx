@@ -15,13 +15,13 @@ const games = [
 // ===== EVENT SETTINGS (edit these) =====
 
 // true = bookings AND waiting list are fully locked (site shows "coming soon"). false = everything open.
-const WAITLIST_COMING_SOON = true
+const WAITLIST_COMING_SOON = false
 
 // Dates people can book, in YYYY-MM-DD format (1-3 dates). The day name is added automatically.
-const BOOKING_DATES = ['2026-11-28', '2026-11-29', '2026-11-30']
+const BOOKING_DATES = ['2026-12-02', '2026-12-03']
 
 // Times people can choose. These apply to every date above.
-const TIME_SLOTS = ['10:00 AM', '11:00 AM', '12:00 PM', '01:00 PM', '02:00 PM', '03:00 PM', '04:00 PM', '05:00 PM']
+const TIME_SLOTS = ['01:00 PM', '02:00 PM', '03:00 PM', '04:00 PM']
 
 // =======================================
 
